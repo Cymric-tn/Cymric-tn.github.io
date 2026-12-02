@@ -3,24 +3,42 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ibrahim Fourati</title>
+<title>Ibrahim Fourati · Embedded Systems, Robotics &amp; Computer Vision</title>
+<meta name="description" content="Ibrahim Fourati, Computer Systems Engineering student at SMU MedTech (Tunis). Embedded systems, robotics, computer vision and IoT security: SpiroHome, Dexter, a wheeled humanoid, DustCast and more.">
+<link rel="canonical" href="https://cymric-tn.github.io/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/photo.jpg">
+<meta name="theme-color" content="#a3172a">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Ibrahim Fourati">
+<meta property="og:title" content="Ibrahim Fourati · Embedded Systems, Robotics & Computer Vision">
+<meta property="og:description" content="Computer Systems Engineering student building embedded, robotic and computer-vision systems end to end.">
+<meta property="og:url" content="https://cymric-tn.github.io/">
+<meta property="og:image" content="https://cymric-tn.github.io/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ibrahim Fourati, drawn as a part on a red circuit board">
+<meta property="profile:first_name" content="Ibrahim">
+<meta property="profile:last_name" content="Fourati">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ibrahim Fourati · Embedded Systems, Robotics & Computer Vision">
+<meta name="twitter:description" content="Computer Systems Engineering student building embedded, robotic and computer-vision systems end to end.">
+<meta name="twitter:image" content="https://cymric-tn.github.io/img/og.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Ibrahim Fourati","url":"https://cymric-tn.github.io/","image":"https://cymric-tn.github.io/img/photo.jpg","jobTitle":"Computer Systems Engineering student","affiliation":{"@type":"CollegeOrUniversity","name":"South Mediterranean University (SMU MedTech)"},"address":{"@type":"PostalAddress","addressLocality":"Tunis","addressCountry":"TN"},"knowsAbout":["Embedded systems","Robotics","Computer vision","IoT security","ESP32","STM32","ROS 2"],"sameAs":["https://www.linkedin.com/in/ibrahim-fourati-smu/","https://github.com/Cymric-tn"]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE everyday-to-occasion: an engineer's personal site, confident and exact
-   IDEA a component datasheet bound around a populated circuit board
-   PICTURE red solder-mask board, each project a real-looking part (module, camera, QFP, cells) wired to a bus; click a part to jump to it
-   COLOUR white paper, near-black ink, solder-mask red field, tin-gold pads and traces, silkscreen white
-   TYPE Archivo condensed heavy for display, IBM Plex Sans for text, Plex Mono only as silkscreen on the board
-   LAYOUT name across the top, board full-bleed beneath, summary + figures row; then ruled datasheet sections. Phone: name, board (2 cols), figures */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141214);--ink:light-dark(#161314,#f2ece8);--soft:light-dark(#5b5154,#b9aeaa);--rule:light-dark(#e6dedb,#352e30);--mask:light-dark(#a3172a,#7a1220);--mask2:light-dark(#7e0f1f,#550a15);--gold:#d8b25a;--silk:#fff6ec;--link:light-dark(#a3172a,#ff7a7a);--chip:light-dark(#f6efed,#1f1a1c)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141214);--ink:light-dark(#161314,#f2ece8);--soft:light-dark(#5b5154,#b9aeaa);--rule:light-dark(#e6dedb,#352e30);--mask:light-dark(#a3172a,#7a1220);--mask2:light-dark(#7e0f1f,#550a15);--gold:#d8b25a;--silk:#fff6ec;--link:light-dark(#a3172a,#ff7a7a);--accent:light-dark(#a3172a,#ff7a7a);--chip:light-dark(#f6efed,#1f1a1c)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px;scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
 a{color:var(--link);text-underline-offset:3px}
 a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+img{max-width:100%;height:auto;display:block}
 h1,h2,h3{font-family:Archivo,"Arial Narrow",sans-serif;font-stretch:78%;letter-spacing:-.02em;line-height:1.05;margin:0;text-wrap:balance}
 h1{font-size:clamp(46px,8vw,88px);font-weight:800}
 h2{font-size:clamp(32px,4.4vw,48px);font-weight:800}
@@ -28,6 +46,8 @@ h3{font-size:22px;font-weight:700;font-stretch:88%}
 p{margin:0}
 .wrap{max-width:1240px;margin:0 auto}
 .band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.skip{position:absolute;left:-999px;top:8px;z-index:10;background:var(--bg);padding:8px 12px}
+.skip:focus{left:8px}
 nav{position:relative;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule);padding:0 max(5vw,16px)}
 nav .wrap{display:flex;align-items:center;gap:20px;min-height:60px;flex-wrap:wrap}
 nav .me{font:700 19px Archivo,sans-serif;font-stretch:80%;color:var(--ink);text-decoration:none;margin-right:auto}
@@ -36,12 +56,18 @@ nav .me{font:700 19px Archivo,sans-serif;font-stretch:80%;color:var(--ink);text-
 .scroll a:hover{background:var(--chip)}
 @media(min-width:900px){nav{position:sticky;top:0}}
 .hero{padding-bottom:28px}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:20px 40px}
+.hero .wrap{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:end;gap:20px 40px}
+.photo{width:clamp(120px,13vw,168px);aspect-ratio:4/5;object-fit:cover;border-radius:10px;border:3px solid var(--mask);box-shadow:6px 8px 0 color-mix(in srgb,var(--mask) 25%,transparent)}
 .role{font-size:clamp(18px,2vw,22px);color:var(--soft);margin-top:14px;max-width:34ch}
 .contact{display:flex;flex-direction:column;gap:6px;font-size:15.5px;text-align:right}
 .contact span{white-space:nowrap}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:7px;font-weight:600;font-size:15px;text-decoration:none;border:2px solid var(--accent);color:var(--accent)}
+.btn.primary{background:var(--mask);border-color:var(--mask);color:var(--silk)}
+.btn:hover{filter:brightness(1.12)}
+.btn svg{width:18px;height:18px;flex:none}
 .board{background:var(--mask);position:relative}
-.fig{position:relative;height:clamp(340px,34vw,420px)}
+.fig{position:relative;height:clamp(480px,44vw,600px)}
 .fig>svg{position:absolute;inset:0;width:100%;height:100%;display:block}
 .board .cap{position:absolute;right:max(5vw,16px);bottom:10px;color:var(--silk);opacity:.75;font-size:13px;pointer-events:none}
 svg text{font-family:"IBM Plex Mono",monospace;font-weight:500}
@@ -56,9 +82,7 @@ svg text{font-family:"IBM Plex Mono",monospace;font-weight:500}
 .edu b{font-weight:600}
 .figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;border-top:2px solid var(--ink)}
 .figs div{padding:14px 12px 16px 0;border-bottom:1px solid var(--rule)}
-.figs strong{display:block;font:800 clamp(34px,4vw,46px)/1 Archivo,sans-serif;font-stretch:78%;color:var(--mask)}
-:root[data-theme=dark] .figs strong{color:#ff7a7a}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .figs strong{color:#ff7a7a}}
+.figs strong{display:block;font:800 clamp(34px,4vw,46px)/1 Archivo,sans-serif;font-stretch:78%;color:var(--accent)}
 .figs span{font-size:15px;color:var(--soft)}
 .sec{border-top:1px solid var(--rule)}
 .sec .wrap{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:24px 56px}
@@ -74,16 +98,20 @@ li{margin:5px 0;max-width:72ch}
 li::marker{color:var(--mask)}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
 .tags span{background:var(--chip);border:1px solid var(--rule);border-radius:5px;padding:3px 9px;font-size:13.5px;white-space:nowrap}
-.proj .ref{font:500 14px "IBM Plex Mono",monospace;color:var(--mask);display:block;margin-bottom:6px}
-:root[data-theme=dark] .proj .ref{color:#ff7a7a}
+.links{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:14px;font-weight:600;font-size:15px}
+.links a{display:inline-flex;align-items:center;gap:6px}
+.links svg{width:16px;height:16px}
+.proj .ref{font:500 14px "IBM Plex Mono",monospace;color:var(--accent);display:block;margin-bottom:6px}
 .proj .ctx{color:var(--soft);font-size:15px;margin-top:4px}
 .spec{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:12px;font-size:14.5px}
 .spec b{font:800 22px/1 Archivo,sans-serif;font-stretch:80%;display:block;color:var(--ink)}
 .spec div{color:var(--soft)}
+.shot{margin:16px 0 6px;max-width:640px;border:1px solid var(--rule);border-radius:8px;overflow:hidden;background:#fff}
+.shot.tall{max-width:280px}
+.shot figcaption{font-size:13.5px;color:#5b5154;padding:8px 12px;border-top:1px solid #e6dedb;background:#faf6f5}
 .awards{list-style:none;padding:0;margin:0;border-top:2px solid var(--ink)}
 .awards li{display:grid;grid-template-columns:minmax(0,120px) minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--rule);margin:0;max-width:none}
-.awards .place{font:800 28px/1 Archivo,sans-serif;font-stretch:78%;color:var(--mask);white-space:nowrap}
-:root[data-theme=dark] .awards .place{color:#ff7a7a}
+.awards .place{font:800 28px/1 Archivo,sans-serif;font-stretch:78%;color:var(--accent);white-space:nowrap}
 .awards .yr{color:var(--soft);white-space:nowrap;font-size:15px}
 .skills{display:grid;border-top:2px solid var(--ink)}
 .skills div{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr);gap:8px 24px;padding:14px 0;border-bottom:1px solid var(--rule)}
@@ -95,13 +123,14 @@ footer h2{color:var(--silk)}
 footer p{margin-top:12px;max-width:46ch;opacity:.9}
 footer a{color:var(--silk)}
 footer .contact{text-align:right}
+footer .btn{border-color:var(--silk);color:var(--silk)}
 footer small{display:block;margin-top:28px;opacity:.75;font-size:13px}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .awards .place,:root:not([data-theme=light]) .proj .ref{color:#ff7a7a}}
-@media(max-width:860px){.intro .wrap,.sec .wrap{grid-template-columns:minmax(0,1fr)}.sec .side p{max-width:60ch}}
+@media(max-width:860px){.intro .wrap,.sec .wrap{grid-template-columns:minmax(0,1fr)}.sec .side p{max-width:60ch}.hero .wrap{grid-template-columns:auto minmax(0,1fr)}.hero .contact{grid-column:1/-1;text-align:left}}
 @media(max-width:600px){
 .hero .wrap,footer .wrap{grid-template-columns:minmax(0,1fr)}
+.photo{width:120px}
 .contact,footer .contact{text-align:left}
-.fig{height:540px}
+.fig{height:880px}
 .row{grid-template-columns:minmax(0,1fr)}
 .awards li{grid-template-columns:minmax(0,1fr) auto}
 .awards .place{grid-column:1/-1}
@@ -111,7 +140,8 @@ nav .wrap{gap:0}nav .me{width:100%;padding-top:12px}
 </style>
 </head>
 <body>
-<nav><div class="wrap">
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Sections"><div class="wrap">
   <a class="me" href="#top">Ibrahim Fourati</a>
   <div class="scroll">
     <a href="#experience">Experience</a><a href="#internships">Internships</a><a href="#projects">Projects</a><a href="#achievements">Achievements</a><a href="#leadership">Leadership</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
@@ -119,19 +149,26 @@ nav .wrap{gap:0}nav .me{width:100%;padding-top:12px}
 </div></nav>
 
 <header class="band hero" id="top"><div class="wrap">
+  <img class="photo" src="img/photo.jpg" width="480" height="600" alt="Portrait of Ibrahim Fourati">
   <div>
     <h1>Ibrahim Fourati</h1>
     <p class="role">Computer Systems Engineering student building embedded, robotic and computer-vision systems end to end.</p>
+    <div class="cta">
+      <a class="btn primary" href="Ibrahim-Fourati-CV.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>Download CV</a>
+      <a class="btn" href="https://github.com/Cymric-tn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>GitHub</a>
+    </div>
   </div>
   <div class="contact">
     <a href="mailto:Ibrahim.fourati@ieee.org">Ibrahim.fourati@ieee.org</a>
     <span>+216 44 588 369</span>
     <a href="https://www.linkedin.com/in/ibrahim-fourati-smu/">LinkedIn</a>
+    <a href="https://github.com/Cymric-tn">github.com/Cymric-tn</a>
   </div>
 </div></header>
 
+<main id="main">
 <section class="board" aria-label="Projects drawn as parts on a circuit board">
-  <div class="fig"><svg id="pcb" role="img" aria-label="Circuit board with five parts: SpiroHome, Dexter, Lumi, PromptWATT and Pisun"></svg></div>
+  <div class="fig"><svg id="pcb" role="img" aria-label="Circuit board with one part per project"></svg></div>
   <span class="cap">Select a part to open its project</span>
 </section>
 
@@ -150,53 +187,212 @@ nav .wrap{gap:0}nav .me{width:100%;padding-top:12px}
 
 <section class="band sec" id="experience"><div class="wrap">
   <div class="side"><h2>Experience</h2><p>Running the spaces where students at SMU turn designs into hardware.</p></div>
-  <div class="rows" id="exp"></div>
+  <div class="rows">
+    <article class="row"><div class="when"><span>Jan 2026 to present</span></div><div>
+      <h3>Student Team Leader</h3><p class="org">SMU FabLab · Tunis</p>
+      <ul><li>Assist students with their engineering projects, from design to prototyping and fabrication.</li><li>Manage FabLab equipment and keep the inventory of tools, components and materials in check.</li></ul>
+    </div></article>
+    <article class="row"><div class="when"><span>Sept 2024 to June 2025</span></div><div>
+      <h3>Officer Lead</h3><p class="org">SMU Makerspace · Tunis</p>
+      <ul><li>Managed a team of 10 members supporting student engineering projects in prototyping, electronics integration and mechanical design.</li><li>Coordinated tools, materials and fabrication resources, including 3D modelling and printing of prototype parts.</li></ul>
+    </div></article>
+  </div>
 </div></section>
 
 <section class="band sec" id="internships"><div class="wrap">
   <div class="side"><h2>Internships</h2><p>Security hardening, payment hardware and plant-disease detection.</p></div>
-  <div class="rows" id="int"></div>
+  <div class="rows">
+    <article class="row"><div class="when"><span>June to July 2026</span></div><div>
+      <h3>Cybersecurity Intern</h3><p class="org">No Breach Training Hub · Tunis</p>
+      <ul>
+        <li>Built and hardened an industrial MQTT telemetry pipeline (Mosquitto broker, Node.js sensors, Next.js dashboard) through a full defence-in-depth lifecycle, each layer verified with reproducible tests.</li>
+        <li>Implemented mutual TLS with a project-owned OpenSSL PKI and automated certificate provisioning, eliminating anonymous and plaintext access at the transport layer.</li>
+        <li>Contained node compromise using Docker network isolation and host-level iptables micro-segmentation (egress denial, broker-only lateral movement).</li>
+        <li>Deployed Suricata IDS with custom detection rules feeding a Wazuh SIEM, and trained ML intrusion detectors (XGBoost, 1D-CNN) on the TON-IoT dataset.</li>
+      </ul>
+      <div class="tags"><span>MQTT</span><span>mTLS</span><span>Suricata</span><span>Wazuh</span><span>XGBoost</span></div>
+      <div class="links"><a href="https://github.com/Cymric-tn/Iot-Fortress">IoT Edge Fortress lab on GitHub →</a></div>
+    </div></article>
+    <article class="row"><div class="when"><span>June to July 2025</span></div><div>
+      <h3>Embedded Systems Intern</h3><p class="org">ASQII · Tunis</p>
+      <ul>
+        <li>Designed the coin payment and change-dispensing system of a medication vending machine on ESP32, with a programmable coin acceptor and PCA9685 servo driver.</li>
+        <li>Controlled 6 servo-driven coin hoppers for automated change distribution.</li>
+        <li>Took the system from firmware and breadboard prototype to 3D-modelled and 3D-printed mechanical parts.</li>
+      </ul>
+      <div class="tags"><span>ESP32</span><span>PCA9685</span><span>3D printing</span></div>
+    </div></article>
+    <article class="row"><div class="when"><span>June to July 2024</span></div><div>
+      <h3>Computer Vision Intern</h3><p class="org">SMU · Tunis</p>
+      <ul>
+        <li>Developed plant disease detection models for hydroponic basil and rocket crops using OpenCV, Roboflow and Kaggle datasets.</li>
+        <li>Achieved 99% classification accuracy on a curated dataset of 11,000+ labelled images under controlled conditions.</li>
+        <li>Explored colour-based anomaly detection for plant health monitoring.</li>
+      </ul>
+      <div class="tags"><span>OpenCV</span><span>Roboflow</span></div>
+    </div></article>
+  </div>
 </div></section>
 
 <section class="band sec" id="projects"><div class="wrap">
   <div class="side"><h2>Projects</h2><p>Each one appears as a part on the board above. Part numbers match.</p></div>
-  <div class="rows proj" id="prj"></div>
+  <div class="rows proj" id="prj">
+
+    <article class="row" id="p-spirohome" data-ref="U1" data-kind="module" data-name="SpiroHome"><div class="when"><span class="ref">U1</span><span>2026</span></div><div>
+      <h3>SpiroHome</h3><p class="org">Multi-parameter home spirometer</p><p class="ctx">IEEE R8 Hardware Contest 2026 · Top 20 of 200+</p>
+      <div class="spec"><div><b>4</b>vital signs measured</div><div><b>×100</b>front-end gain</div><div><b>BLE</b>Android companion</div></div>
+      <figure class="shot"><img src="img/spirohome.png" width="900" height="685" loading="lazy" alt="SpiroHome block diagram: mouthpiece and MPX2010DP pressure sensor into an LM358 amplifier, MAX30102 and MCP9808 sensors over I2C, all into an ESP32-S3 that drives an OLED and an Android app over BLE"><figcaption>System architecture, from the IEEE-format paper</figcaption></figure>
+      <ul>
+        <li>Led the design of a low-cost portable spirometer on ESP32-S3 combining spirometry with SpO₂, heart rate and temperature monitoring, with fully offline on-device analytics.</li>
+        <li>Built the differential-pressure front end (MPX2010DP + gain-100 difference amplifier) with ratiometric correction and software baseline subtraction for common-mode offset.</li>
+        <li>Developed a native Android (Kotlin) companion app over BLE for live readings, session history and trend tracking.</li>
+        <li>First author of an IEEE-format paper submitted to the IEEE Tunisia Section Student Paper Contest 2026.</li>
+      </ul>
+      <div class="tags"><span>ESP32-S3</span><span>MPX2010DP</span><span>Kotlin</span><span>BLE</span></div>
+    </div></article>
+
+    <article class="row" id="p-humanoid" data-ref="U2" data-kind="servo" data-name="Humanoid"><div class="when"><span class="ref">U2</span><span>2026</span></div><div>
+      <h3>Wheeled Humanoid</h3><p class="org">75 cm humanoid robot on a differential wheeled base</p><p class="ctx">IEEE RAS Tunisia × ODC FabLab · RAS Build Challenge</p>
+      <div class="spec"><div><b>75 cm</b>tall</div><div><b>2 × 3-DOF</b>arms, pan/tilt head</div><div><b>30</b>firmware unit tests</div></div>
+      <figure class="shot tall"><img src="img/humanoid.jpg" width="571" height="753" loading="lazy" alt="CAD render of the wheeled humanoid: black torso and head on an orange wheeled base, one arm raised"><figcaption>CAD render of the assembly</figcaption></figure>
+      <ul>
+        <li>Designed a 75 cm robot with two 3-DOF arms and a pan/tilt head on a differential wheeled base, built around the challenge kit.</li>
+        <li>Wrote the Arduino Mega 2560 firmware (PlatformIO, C++) with a hardware-independent controller core, so the same code runs on the robot, in 30 unit tests and in simulation.</li>
+        <li>Generated a MuJoCo digital twin from the CAD and ran the real firmware against it: drive, turn, stop before an obstacle, then arm and head gestures.</li>
+        <li>Added a Raspberry Pi 5 service for OLED eyes, the head camera and a web control page, and produced the full fabrication package: 16 printed parts, 11 laser-cut plates, 30 drawing sheets and the wiring diagram.</li>
+      </ul>
+      <div class="tags"><span>Arduino Mega</span><span>Raspberry Pi 5</span><span>MuJoCo</span><span>PlatformIO</span><span>CAD</span></div>
+      <div class="links"><a href="https://github.com/Cymric-tn/wheeled-humanoid">Code, CAD and simulation on GitHub →</a></div>
+    </div></article>
+
+    <article class="row" id="p-dexter" data-ref="U3" data-kind="lens" data-name="Dexter"><div class="when"><span class="ref">U3</span><span>2026</span></div><div>
+      <h3>Dexter</h3><p class="org">Autonomous mobile manipulator robot</p><p class="ctx">Modular robotics education platform</p>
+      <div class="spec"><div><b>2</b>MCUs over UART</div><div><b>3-DOF</b>printed arm</div><div><b>3S</b>LiPo, USB-C PD</div></div>
+      <ul>
+        <li>Built a multi-mode autonomous robot with PID line following (5× IR array), ultrasonic obstacle avoidance via a state machine, and vision-guided pick-and-place.</li>
+        <li>Architected a dual-MCU Commander/Executor split over UART: ESP32-S3 with OV5640 camera for vision and high-level logic; a dedicated board for motor control (TB6612FNG), sensors and the MPU-6050 IMU.</li>
+        <li>Integrated a 3-DOF 3D-printed EEZYbotARM MK2 driven through a PCA9685 servo driver, using colour detection and inverse kinematics for object grasping.</li>
+        <li>Designed the power system: 3S LiPo with USB-C PD charging (HUSB238), BMS, and isolated 5 V logic / 6 V servo buck rails with star-point grounding.</li>
+      </ul>
+      <div class="tags"><span>ESP32-S3</span><span>OV5640</span><span>PID</span><span>Inverse kinematics</span></div>
+      <div class="links"><a href="https://github.com/Cymric-tn/Dexter">Documentation on GitHub →</a></div>
+    </div></article>
+
+    <article class="row" id="p-dustcast" data-ref="U4" data-kind="dip" data-name="DustCast"><div class="when"><span class="ref">U4</span><span>2026</span></div><div>
+      <h3>DustCast</h3><p class="org">Rooftop solar production forecasting for Tunisia</p><p class="ctx">PESTGM 7.0 CDC Tech Challenge · Track 1</p>
+      <div class="spec"><div><b>266</b>prototype units</div><div><b>24</b>governorates</div><div><b>5</b>competing models</div></div>
+      <figure class="shot"><img src="img/dustcast.jpg" width="1200" height="720" loading="lazy" alt="DustCast operator dashboard with forecast charts and uncertainty bands"><figcaption>Operator dashboard</figcaption></figure>
+      <ul>
+        <li>Built a forecasting platform for Tunisia's rooftop solar output at district, governorate and national scale, with forecasts up to 7 days ahead (evaluated to 3 days).</li>
+        <li>Combined Open-Meteo weather forecasts and CAMS dust data with pvlib physics and five competing models, refit monthly and selected on held-back data.</li>
+        <li>Added per-site conformal prediction intervals with measured coverage, a decision layer for the grid operator, a documented HTTP API and a dashboard.</li>
+      </ul>
+      <div class="tags"><span>Python</span><span>pvlib</span><span>Conformal prediction</span><span>Time series</span></div>
+      <div class="links"><a href="https://github.com/Cymric-tn/dustcast-pestgm">Code and report on GitHub →</a></div>
+    </div></article>
+
+    <article class="row" id="p-lumi" data-ref="U5" data-kind="soic" data-name="Lumi"><div class="when"><span class="ref">U5</span><span>2026</span></div><div>
+      <h3>Lumi</h3><p class="org">GenAI peer learning companion</p><p class="ctx">IEEE WIE ACT 5.0 EdNova Technical Challenge</p>
+      <div class="spec"><div><b>4</b>languages</div><div><b>Live</b>shared whiteboard</div></div>
+      <figure class="shot"><img src="img/lumi.jpg" width="1200" height="747" loading="lazy" alt="Lumi learner dashboard with a progress map and the AI companion panel open"><figcaption>Learner dashboard with the AI companion</figcaption></figure>
+      <ul>
+        <li>Built a multilingual AI study companion (French, English, Arabic and Tunisian Darija) designed as an add-on to existing LMS platforms.</li>
+        <li>Developed a Node.js/Express + Socket.IO + SQLite web app with React dashboards, role-based login, and a real-time collaborative whiteboard with AI fact-check and questioning tools.</li>
+        <li>Orchestrated a Python LLM engine around FelCloud’s hosted model, with local models for embeddings and speech powering group voice chat with AI.</li>
+      </ul>
+      <div class="tags"><span>Node.js</span><span>Socket.IO</span><span>React</span><span>LLMs</span></div>
+      <div class="links"><a href="https://github.com/Cymric-tn/Wie-Act">Code on GitHub →</a></div>
+    </div></article>
+
+    <article class="row" id="p-promptwatt" data-ref="U6" data-kind="qfp" data-name="PromptWATT"><div class="when"><span class="ref">U6</span><span>2025</span></div><div>
+      <h3>PromptWATT</h3><p class="org">PromptWATT-Lite, intelligent power monitoring</p><p class="ctx">Embedded IoT</p>
+      <div class="spec"><div><b>&lt;100 ms</b>fault response</div><div><b>&lt;200 ms</b>end-to-end latency</div><div><b>12-bit</b>precision</div></div>
+      <ul>
+        <li>Engineered a dual-channel DC power monitor (0–26 V, 0–5 A) with 12-bit measurement precision, under 100 ms fault response, and independent relay-based load protection.</li>
+        <li>Implemented STM32 bare-metal firmware with a non-blocking cooperative scheduler, JSON telemetry and a wireless ESP32 bridge, keeping end-to-end latency under 200 ms.</li>
+        <li>Integrated an Ollama LLM assistant with function calling for natural-language control (“turn off channel 1”), diagnostics and threshold management, plus a Streamlit dashboard with live charts and energy tracking.</li>
+      </ul>
+      <div class="tags"><span>STM32 bare-metal</span><span>ESP32</span><span>Ollama</span><span>Streamlit</span></div>
+    </div></article>
+
+    <article class="row" id="p-pisun" data-ref="U7" data-kind="cells" data-name="Pisun"><div class="when"><span class="ref">U7</span><span>2024</span></div><div>
+      <h3>Pisun</h3><p class="org">Solar panel anomaly detection</p><p class="ctx">Computer vision project</p>
+      <div class="spec"><div><b>3</b>anomaly classes</div></div>
+      <ul>
+        <li>Built a Raspberry Pi camera system that captures panel images periodically and runs a YOLOv8 model to detect dust, snow and damage.</li>
+        <li>Added alerts that notify homeowners and maintenance teams when an anomaly is detected.</li>
+      </ul>
+      <div class="tags"><span>Raspberry Pi</span><span>YOLOv8</span></div>
+    </div></article>
+
+    <article class="row" id="p-feyaq" data-ref="U8" data-kind="led" data-name="Feyaq"><div class="when"><span class="ref">U8</span><span>2024</span></div><div>
+      <h3>Feyaq</h3><p class="org">Violence detection for school security cameras</p><p class="ctx">Google Solution Challenge 2024</p>
+      <div class="spec"><div><b>VGG19 + LSTM</b>video model</div></div>
+      <ul>
+        <li>Designed a school-safety system that watches security-camera footage, scores the risk of a fight and alerts a supervisor, who checks the live feed in an app and files a report.</li>
+        <li>Built the video model in TensorFlow/Keras: a pre-trained VGG19 extracts features from each frame and an LSTM learns the motion across frames.</li>
+        <li>Planned the report flow so supervisors' verdicts feed back into the training data.</li>
+      </ul>
+      <div class="tags"><span>TensorFlow</span><span>Keras</span><span>OpenCV</span><span>LSTM</span></div>
+      <div class="links"><a href="https://github.com/Cymric-tn/Feyaq-Google-Solution-Challenge-Sumission">Code on GitHub →</a></div>
+    </div></article>
+
+  </div>
 </div></section>
 
 <section class="band sec" id="achievements"><div class="wrap">
   <div class="side"><h2>Achievements</h2><p>Competitions and recognition, newest first.</p></div>
-  <ul class="awards" id="awd"></ul>
+  <ul class="awards">
+    <li><span class="place">3rd</span><span>ODCx Adwiya Hackathon</span><span class="yr">Oct 2026</span></li>
+    <li><span class="place">1st</span><span>FST Talk Hackathon</span><span class="yr">Apr 2026</span></li>
+    <li><span class="place">Top 20</span><span>IEEE Region 8 Hardware Contest, out of 200+ teams, with <a href="#p-spirohome">SpiroHome</a></span><span class="yr">2026</span></li>
+    <li><span class="place">3rd</span><span>Dronathon Hackathon, ENSIT</span><span class="yr">Oct 2025</span></li>
+    <li><span class="place">Best Chapter</span><span>IEEE RAS SMU, at SMU</span><span class="yr">2025</span></li>
+    <li><span class="place">2nd</span><span>WeHelp 2.0 Hackathon, SMU</span><span class="yr">2024</span></li>
+    <li><span class="place">3rd</span><span>DevFest Hackathon, SMU</span><span class="yr">2024</span></li>
+    <li><span class="place">Rising Star</span><span>Member award, IEEE SMU</span><span class="yr">2024</span></li>
+  </ul>
 </div></section>
 
 <section class="band sec" id="leadership"><div class="wrap">
   <div class="side"><h2>Leadership</h2><p>From Vice Chair to Chair of IEEE RAS SMU, and TSYP ambassador for the Student Branch.</p></div>
   <div class="rows">
-    <div class="row"><div class="when"><span>2024 to 2025</span></div><div>
+    <article class="row"><div class="when"><span>2024 to 2025</span></div><div>
       <h3>IEEE RAS SMU Student Branch Chapter</h3><p class="org">Vice Chair (2024), then Chair (2025)</p>
       <ul>
         <li>Organised 20+ workshops and led the chapter to the Best Chapter award at SMU (2025).</li>
         <li>Hosted the TechRevive 2.0 Hackathon on reverse engineering and reusing old components, and the Robogenesis Conference on swarm robotics, with a hackathon, expert panels and workshops.</li>
         <li>As Robotics Instructor, taught workshops on motor control, ROS 2, computer vision and Arduino/ESP32 development.</li>
-      </ul></div></div>
-    <div class="row"><div class="when"><span>TSYP13, TSYP14</span></div><div>
-      <h3>IEEE SMU Student Branch</h3><p class="org">TSYP Ambassador, two editions</p></div></div>
+      </ul></div></article>
+    <article class="row"><div class="when"><span>TSYP13, TSYP14</span></div><div>
+      <h3>IEEE SMU Student Branch</h3><p class="org">TSYP Ambassador, two editions</p></div></article>
   </div>
 </div></section>
 
 <section class="band sec" id="skills"><div class="wrap">
   <div class="side"><h2>Skills</h2><p>Languages, boards and tools I use regularly.</p></div>
-  <div class="skills" id="skl"></div>
+  <div class="skills">
+    <div><h3>Languages</h3><div class="tags"><span>Python</span><span>C/C++</span><span>Embedded C</span><span>JavaScript</span><span>Kotlin</span></div></div>
+    <div><h3>Embedded &amp; robotics</h3><div class="tags"><span>ESP32 / ESP32-S3</span><span>STM32 (bare-metal)</span><span>Raspberry Pi</span><span>Arduino</span><span>PlatformIO</span><span>ROS 2</span><span>MuJoCo</span><span>PID control</span><span>UART / I2C / SPI</span><span>BLE</span><span>MQTT</span></div></div>
+    <div><h3>AI / ML</h3><div class="tags"><span>PyTorch</span><span>TensorFlow / Keras</span><span>OpenCV</span><span>YOLOv8</span><span>XGBoost</span><span>Roboflow</span><span>LLM integration (Ollama)</span></div></div>
+    <div><h3>Web &amp; apps</h3><div class="tags"><span>Node.js</span><span>Express</span><span>React</span><span>Next.js</span><span>Socket.IO</span><span>SQLite</span><span>Streamlit</span><span>Gradio</span><span>Android</span></div></div>
+    <div><h3>Security</h3><div class="tags"><span>mTLS / OpenSSL PKI</span><span>Suricata</span><span>Wazuh</span><span>iptables</span><span>Docker</span></div></div>
+    <div><h3>Tools</h3><div class="tags"><span>Git</span><span>Linux</span><span>CAD</span><span>3D printing</span><span>Laser cutting</span><span>Prototyping</span></div></div>
+  </div>
 </div></section>
+</main>
 
 <footer class="band" id="contact"><div class="wrap">
   <div>
     <h2>Let's build something</h2>
     <p>I'm open to internships, research collaborations and hardware projects in embedded systems, robotics and computer vision.</p>
+    <div class="cta"><a class="btn" href="Ibrahim-Fourati-CV.pdf" download>Download CV</a></div>
   </div>
   <div class="contact">
     <a href="mailto:Ibrahim.fourati@ieee.org">Ibrahim.fourati@ieee.org</a>
     <span>+216 44 588 369</span>
     <a href="https://www.linkedin.com/in/ibrahim-fourati-smu/">linkedin.com/in/ibrahim-fourati-smu</a>
+    <a href="https://github.com/Cymric-tn">github.com/Cymric-tn</a>
     <span>Tunis, Tunisia</span>
   </div>
 </div>
@@ -205,51 +401,10 @@ nav .wrap{gap:0}nav .me{width:100%;padding-top:12px}
 
 <script>
 {
-const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const list=a=>'<ul>'+a.map(x=>'<li>'+x+'</li>').join('')+'</ul>';
-const tags=a=>'<div class="tags">'+a.map(t=>'<span>'+esc(t)+'</span>').join('')+'</div>';
-
-const exp=[
- {when:'Jan 2026 to present',t:'Student Team Leader',o:'SMU FabLab · Tunis',b:['Assist students with their engineering projects, from design to prototyping and fabrication.','Manage FabLab equipment and keep the inventory of tools, components and materials in check.']},
- {when:'Sept 2024 to June 2025',t:'Officer Lead',o:'SMU Makerspace · Tunis',b:['Managed a team of 10 members supporting student engineering projects in prototyping, electronics integration and mechanical design.','Coordinated tools, materials and fabrication resources, including 3D modelling and printing of prototype parts.']}
-];
-const int=[
- {when:'June to July 2026',t:'Cybersecurity Intern',o:'No Breach Training Hub · Tunis',b:['Built and hardened an industrial MQTT telemetry pipeline (Mosquitto broker, Node.js sensors, Next.js dashboard) through a full defence-in-depth lifecycle, each layer verified with reproducible tests.','Implemented mutual TLS with a project-owned OpenSSL PKI and automated certificate provisioning, eliminating anonymous and plaintext access at the transport layer.','Contained node compromise using Docker network isolation and host-level iptables micro-segmentation (egress denial, broker-only lateral movement).','Deployed Suricata IDS with custom detection rules feeding a Wazuh SIEM, and trained ML intrusion detectors (XGBoost, 1D-CNN) on the TON-IoT dataset.'],k:['MQTT','mTLS','Suricata','Wazuh','XGBoost']},
- {when:'June to July 2025',t:'Embedded Systems Intern',o:'ASQII · Tunis',b:['Designed the coin payment and change-dispensing system of a medication vending machine on ESP32, with a programmable coin acceptor and PCA9685 servo driver.','Controlled 6 servo-driven coin hoppers for automated change distribution.','Took the system from firmware and breadboard prototype to 3D-modelled and 3D-printed mechanical parts.'],k:['ESP32','PCA9685','3D printing']},
- {when:'June to July 2024',t:'Computer Vision Intern',o:'SMU · Tunis',b:['Developed plant disease detection models for hydroponic basil and rocket crops using OpenCV, Roboflow and Kaggle datasets.','Achieved 99% classification accuracy on a curated dataset of 11,000+ labelled images under controlled conditions.','Explored colour-based anomaly detection for plant health monitoring.'],k:['OpenCV','Roboflow']}
-];
-const row=e=>`<div class="row"><div class="when"><span>${esc(e.when)}</span></div><div><h3>${esc(e.t)}</h3><p class="org">${esc(e.o)}</p>${list(e.b.map(esc))}${e.k?tags(e.k):''}</div></div>`;
-document.getElementById('exp').innerHTML=exp.map(row).join('');
-document.getElementById('int').innerHTML=int.map(row).join('');
-
-const P=[
- {id:'spirohome',ref:'U1',kind:'module',name:'SpiroHome',sub:'Multi-parameter home spirometer',ctx:'IEEE R8 Hardware Contest 2026 · Top 20 of 200+',yr:'2026',
-  b:['Led the design of a low-cost portable spirometer on ESP32-S3 combining spirometry with SpO₂, heart rate and temperature monitoring, with fully offline on-device analytics.','Built the differential-pressure front end (MPX2010DP + gain-100 difference amplifier) with ratiometric correction and software baseline subtraction for common-mode offset.','Developed a native Android (Kotlin) companion app over BLE for live readings, session history and trend tracking.','First author of an IEEE-format paper submitted to the IEEE Tunisia Section Student Paper Contest 2026.'],
-  s:[['4','vital signs measured'],['×100','front-end gain'],['BLE','Android companion']],k:['ESP32-S3','MPX2010DP','Kotlin','BLE']},
- {id:'dexter',ref:'U2',kind:'lens',name:'Dexter',sub:'Autonomous mobile manipulator robot',ctx:'Robotics project',yr:'2026',
-  b:['Built a multi-mode autonomous robot with PID line following (5× IR array), ultrasonic obstacle avoidance via a state machine, and vision-guided pick-and-place.','Architected a dual-MCU Commander/Executor split over UART: ESP32-S3 with OV5640 camera for vision and high-level logic; a dedicated board for motor control (TB6612FNG), sensors and the MPU-6050 IMU.','Integrated a 3-DOF 3D-printed EEZYbotARM MK2 driven through a PCA9685 servo driver, using colour detection and inverse kinematics for object grasping.','Designed the power system: 3S LiPo with USB-C PD charging (HUSB238), BMS, and isolated 5 V logic / 6 V servo buck rails with star-point grounding.'],
-  s:[['2','MCUs over UART'],['3-DOF','printed arm'],['3S','LiPo, USB-C PD']],k:['ESP32-S3','OV5640','PID','Inverse kinematics']},
- {id:'lumi',ref:'U3',kind:'soic',name:'Lumi',sub:'GenAI peer learning companion',ctx:'IEEE WIE ACT 5.0 EdNova Technical Challenge',yr:'2026',
-  b:['Built a multilingual AI study companion (French, English, Arabic and Tunisian Darija) designed as an add-on to existing LMS platforms.','Developed a Node.js/Express + Socket.IO + SQLite web app with React dashboards, role-based login, and a real-time collaborative whiteboard with AI fact-check and questioning tools.','Orchestrated a Python LLM engine around FelCloud’s hosted model, with local models for embeddings and speech powering group voice chat with AI.'],
-  s:[['4','languages'],['Live','shared whiteboard']],k:['Node.js','Socket.IO','React','LLMs']},
- {id:'promptwatt',ref:'U4',kind:'qfp',name:'PromptWATT',sub:'PromptWATT-Lite, intelligent power monitoring',ctx:'Embedded IoT',yr:'2025',
-  b:['Engineered a dual-channel DC power monitor (0–26 V, 0–5 A) with 12-bit measurement precision, under 100 ms fault response, and independent relay-based load protection.','Implemented STM32 bare-metal firmware with a non-blocking cooperative scheduler, JSON telemetry and a wireless ESP32 bridge, keeping end-to-end latency under 200 ms.','Integrated an Ollama LLM assistant with function calling for natural-language control (“turn off channel 1”), diagnostics and threshold management, plus a Streamlit dashboard with live charts and energy tracking.'],
-  s:[['<100 ms','fault response'],['<200 ms','end-to-end latency'],['12-bit','precision']],k:['STM32 bare-metal','ESP32','Ollama','Streamlit']},
- {id:'pisun',ref:'U5',kind:'cells',name:'Pisun',sub:'Solar panel anomaly detection',ctx:'Computer vision project',yr:'2024',
-  b:['Built a Raspberry Pi camera system that captures panel images periodically and runs a YOLOv8 model to detect dust, snow and damage.','Added alerts that notify homeowners and maintenance teams when an anomaly is detected.'],
-  s:[['3','anomaly classes']],k:['Raspberry Pi','YOLOv8']}
-];
-document.getElementById('prj').innerHTML=P.map(p=>`<div class="row" id="p-${p.id}"><div class="when"><span class="ref">${p.ref}</span><span>${p.yr}</span></div><div><h3>${esc(p.name)}</h3><p class="org">${esc(p.sub)}</p><p class="ctx">${esc(p.ctx)}</p><div class="spec">${p.s.map(x=>`<div><b>${esc(x[0])}</b>${esc(x[1])}</div>`).join('')}</div>${list(p.b.map(esc))}${tags(p.k)}</div></div>`).join('');
-
-const A=[['3rd','ODCx Adwiya Hackathon','Oct 2026'],['1st','FST Talk Hackathon','Apr 2026'],['Top 20','IEEE Region 8 Hardware Contest, out of 200+ teams, with SpiroHome','2026'],['3rd','Dronathon Hackathon, ENSIT','Oct 2025'],['Best Chapter','IEEE RAS SMU, at SMU','2025'],['2nd','WeHelp 2.0 Hackathon, SMU','2024'],['3rd','DevFest Hackathon, SMU','2024'],['Rising Star','Member award, IEEE SMU','2024']];
-document.getElementById('awd').innerHTML=A.map(a=>`<li><span class="place">${esc(a[0])}</span><span>${esc(a[1])}</span><span class="yr">${esc(a[2])}</span></li>`).join('');
-
-const S=[['Languages',['Python','C/C++','Embedded C','JavaScript','Kotlin']],['Embedded & robotics',['ESP32 / ESP32-S3','STM32 (bare-metal)','Raspberry Pi','Arduino','PlatformIO','ROS 2','PID control','UART / I2C / SPI','BLE','MQTT']],['AI / ML',['PyTorch','OpenCV','YOLOv8','XGBoost','Roboflow','LLM integration (Ollama)']],['Web & apps',['Node.js','Express','React','Next.js','Socket.IO','SQLite','Streamlit','Gradio','Android']],['Security',['mTLS / OpenSSL PKI','Suricata','Wazuh','iptables','Docker']],['Tools',['Git','Linux','CAD','3D printing','Prototyping']]];
-document.getElementById('skl').innerHTML=S.map(s=>`<div><h3>${esc(s[0])}</h3>${tags(s[1])}</div>`).join('');
-
-/* ---------- board ---------- */
+const P=[...document.querySelectorAll('#prj [data-kind]')].map(e=>({id:e.id,ref:e.dataset.ref,kind:e.dataset.kind,name:e.dataset.name}));
 const svg=document.getElementById('pcb');
-const G='#d8b25a',SILK='#fff6ec';
+svg.setAttribute('aria-label','Circuit board with '+P.length+' parts, one per project: '+P.map(p=>p.name).join(', '));
+const G='#d8b25a',SILK='#fff6ec',LEG='#c9c7c4';
 let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
 function drawPart(p,cx,cy,s){
   const h=s/2;let o=`<rect x="${cx-h+6}" y="${cy-h+8}" width="${s}" height="${s}" rx="4" fill="#000" opacity=".28"/>`;
@@ -270,6 +425,23 @@ function drawPart(p,cx,cy,s){
       o+=`<rect x="${x-s*.12}" y="${y+hh*t-2.5}" width="${s*.12}" height="5" fill="${G}"/><rect x="${x+w}" y="${y+hh*t-2.5}" width="${s*.12}" height="5" fill="${G}"/>`;
       if(q)o+=`<rect x="${x+w*t-2.5}" y="${y-s*.12}" width="5" height="${s*.12}" fill="${G}"/><rect x="${x+w*t-2.5}" y="${y+hh}" width="5" height="${s*.12}" fill="${G}"/>`;}
     o+=`<g class="body"><rect x="${x}" y="${y}" width="${w}" height="${hh}" rx="2" fill="#222024"/><line x1="${x+2}" y1="${y+1}" x2="${x+w-2}" y2="${y+1}" stroke="#fff" opacity=".35"/><circle cx="${x+w*.18}" cy="${y+w*.18}" r="${Math.max(2.5,s*.03)}" fill="#3a373d"/></g>`;
+  }else if(p.kind==='dip'){
+    const w=s*.46,hh=s*.92,x=cx-w/2,y=cy-hh/2,n=8;
+    for(let i=0;i<n;i++){const yy=y+hh*(i+.5)/n-3;o+=`<rect x="${x-s*.14}" y="${yy}" width="${s*.14}" height="6" rx="1" fill="${LEG}"/><rect x="${x+w}" y="${yy}" width="${s*.14}" height="6" rx="1" fill="${LEG}"/><circle cx="${x-s*.14}" cy="${yy+3}" r="4.5" fill="${G}"/><circle cx="${x+w+s*.14}" cy="${yy+3}" r="4.5" fill="${G}"/>`}
+    o+=`<g class="body"><rect x="${x}" y="${y}" width="${w}" height="${hh}" rx="3" fill="#232126"/><path d="M${cx-s*.07} ${y} a${s*.07} ${s*.07} 0 0 0 ${s*.14} 0" fill="#141215"/><line x1="${x+2}" y1="${y+1}" x2="${x+w-2}" y2="${y+1}" stroke="#fff" opacity=".3"/></g>`;
+  }else if(p.kind==='servo'){
+    const w=s*.6,hh=s*.88,x=cx-w/2,y=cy-hh/2+s*.04;
+    o+=`<g class="body"><rect x="${x-s*.14}" y="${y+hh*.2}" width="${w+s*.28}" height="${s*.12}" rx="3" fill="#1f4fa8"/><circle cx="${x-s*.07}" cy="${y+hh*.2+s*.06}" r="${s*.025}" fill="#0e1e44"/><circle cx="${x+w+s*.07}" cy="${y+hh*.2+s*.06}" r="${s*.025}" fill="#0e1e44"/>`;
+    o+=`<rect x="${x}" y="${y}" width="${w}" height="${hh}" rx="4" fill="#2a63c9"/><line x1="${x+3}" y1="${y+1}" x2="${x+w-3}" y2="${y+1}" stroke="#fff" opacity=".4"/>`;
+    o+=`<circle cx="${cx}" cy="${y+hh*.24}" r="${s*.13}" fill="#e9e6e2"/><rect x="${cx-s*.04}" y="${y-s*.06}" width="${s*.08}" height="${s*.44}" rx="${s*.04}" fill="#f3f0ec"/><circle cx="${cx}" cy="${y+hh*.24}" r="${s*.035}" fill="#8f8b87"/>`;
+    o+=`<rect x="${x+w*.18}" y="${y+hh*.62}" width="${w*.64}" height="${hh*.2}" rx="2" fill="#1f4fa8"/></g>`;
+    ['#5a3a22','#c62828','#f39c12'].forEach((c,i)=>{o+=`<rect x="${cx-s*.09+i*s*.06}" y="${y+hh-2}" width="${s*.05}" height="${s*.1}" fill="${c}"/>`});
+  }else if(p.kind==='led'){
+    const r=s*.27,by=cy+s*.12;
+    o+=`<rect x="${cx-s*.12}" y="${by}" width="4" height="${s*.28}" fill="${LEG}"/><rect x="${cx+s*.1}" y="${by}" width="4" height="${s*.23}" fill="${LEG}"/>`;
+    o+=`<circle cx="${cx-s*.12+2}" cy="${by+s*.28}" r="5" fill="${G}"/><circle cx="${cx+s*.1+2}" cy="${by+s*.23}" r="5" fill="${G}"/>`;
+    o+=`<g class="body"><circle cx="${cx}" cy="${by-r*.9}" r="${r*1.9}" fill="url(#glow)"/><rect x="${cx-r*1.15}" y="${by-s*.05}" width="${r*2.3}" height="${s*.08}" rx="2" fill="#ff5a5a"/>`;
+    o+=`<path d="M${cx-r} ${by-s*.05} V${by-r*1.1} A${r} ${r} 0 0 1 ${cx+r} ${by-r*1.1} V${by-s*.05}Z" fill="url(#ledc)"/><path d="M${cx-r*.55} ${by-r*1.1} A${r*.6} ${r*.6} 0 0 1 ${cx} ${by-r*1.7}" stroke="#fff" stroke-width="3" fill="none" opacity=".7" stroke-linecap="round"/></g>`;
   }else{
     const w=s*.9,x=cx-w/2,y=cy-h*.8,hh=s*.8;
     o+=`<g class="body"><rect x="${x}" y="${y}" width="${w}" height="${hh}" rx="2" fill="url(#cell)"/>`;
@@ -282,24 +454,24 @@ function drawPart(p,cx,cy,s){
 const draw=()=>{
   const W=svg.clientWidth,H=svg.clientHeight;if(!W||!H)return;
   seed=7;
-  const cols=W>=760?5:W>=470?3:2,rows=Math.ceil(P.length/cols),pad=Math.max(W*.05,16);
+  const cols=W>=470?4:2,rows=Math.ceil(P.length/cols),pad=Math.max(W*.05,16);
   const top=18,bottom=26,sw=(W-2*pad)/cols,sh=(H-top-bottom)/rows;
-  const s=Math.min(sw*.58,sh*.5,150);
-  let defs=`<defs><linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9e6e2"/><stop offset="1" stop-color="#9c9894"/></linearGradient><radialGradient id="glass" cx=".35" cy=".35"><stop offset="0" stop-color="#5f6f9a"/><stop offset="1" stop-color="#0d1020"/></radialGradient><linearGradient id="cell" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b3f7d"/><stop offset="1" stop-color="#131c3d"/></linearGradient><linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#000" stop-opacity=".18"/></linearGradient></defs>`;
-  let o=`<rect width="${W}" height="${H}" fill="url(#shade)"/>`,tr='',pu='',res=[];
+  const s=Math.min(sw*.58,sh*.5,140);
+  let defs=`<defs><linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9e6e2"/><stop offset="1" stop-color="#9c9894"/></linearGradient><radialGradient id="glass" cx=".35" cy=".35"><stop offset="0" stop-color="#5f6f9a"/><stop offset="1" stop-color="#0d1020"/></radialGradient><linearGradient id="cell" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b3f7d"/><stop offset="1" stop-color="#131c3d"/></linearGradient><radialGradient id="ledc" cx=".4" cy=".35"><stop offset="0" stop-color="#ffb3b3"/><stop offset=".5" stop-color="#ff3b3b"/><stop offset="1" stop-color="#b30f0f"/></radialGradient><radialGradient id="glow"><stop offset="0" stop-color="#ff6b6b" stop-opacity=".55"/><stop offset="1" stop-color="#ff6b6b" stop-opacity="0"/></radialGradient><linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#000" stop-opacity=".18"/></linearGradient></defs>`;
+  let o='',tr='',pu='',res=[];
   P.forEach((p,i)=>{
     const r=Math.floor(i/cols),c=i%cols,inRow=Math.min(cols,P.length-r*cols),off=(cols-inRow)*sw/2;
     const cx=pad+off+sw*(c+.5),cy=top+sh*r+20+Math.max(0,(sh-20-(s+56))/2)+s/2,busY=top+sh*r+8;
     res.push([cx-sw*.42,cy-s/2-14,sw*.84,s+62]);
     tr+=`<path d="M${cx} ${cy-s/2} V${busY+10} l-8 -10" fill="none" stroke="${G}" stroke-width="3" stroke-linejoin="round"/><circle cx="${cx-8}" cy="${busY}" r="5" fill="${G}"/><circle cx="${cx-8}" cy="${busY}" r="2" fill="#5a0c16"/>`;
-    o+=`<a href="#p-${p.id}" class="part" aria-label="${p.name}">${drawPart(p,cx,cy,s)}<text x="${cx}" y="${cy+s/2+24}" text-anchor="middle" fill="${SILK}" font-size="13" opacity=".8">${p.ref}</text><text x="${cx}" y="${cy+s/2+43}" text-anchor="middle" fill="${SILK}" font-size="15">${p.name}</text></a>`;
+    o+=`<a href="#${p.id}" class="part" aria-label="${p.ref} ${p.name}">${drawPart(p,cx,cy,s)}<text x="${cx}" y="${cy+s/2+24}" text-anchor="middle" fill="${SILK}" font-size="13" opacity=".8">${p.ref}</text><text x="${cx}" y="${cy+s/2+43}" text-anchor="middle" fill="${SILK}" font-size="15">${p.name}</text></a>`;
   });
   for(let r=0;r<rows;r++){const y=top+sh*r+8;tr+=`<line x1="${pad*.5}" y1="${y}" x2="${W-pad*.5}" y2="${y}" stroke="${G}" stroke-width="3" opacity=".9"/>`;pu+=`<line class="pulse" style="animation-delay:${-r*1.6}s" x1="${pad*.5}" y1="${y}" x2="${W-pad*.5}" y2="${y}" stroke="#fff" stroke-width="3"/>`}
   let v='';for(let k=0;k<70;k++){const x=rnd()*W,y=top+20+rnd()*(H-top-60);if(res.some(q=>x>q[0]-6&&x<q[0]+q[2]+6&&y>q[1]-6&&y<q[1]+q[3]+6))continue;v+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="3.2" fill="none" stroke="${G}" stroke-width="1.6" opacity=".55"/>`}
   [[14,14],[W-14,14],[14,H-14]].forEach(m=>{v+=`<circle cx="${m[0]}" cy="${m[1]}" r="7" fill="#3b0710" stroke="${G}" stroke-width="2.5"/>`});
-  svg.innerHTML=defs+o.slice(0,o.indexOf('<a'))+v+tr+pu+o.slice(o.indexOf('<a'));
+  svg.innerHTML=defs+`<rect width="${W}" height="${H}" fill="url(#shade)"/>`+v+tr+pu+o;
 };
-const ro=new ResizeObserver(draw);ro.observe(svg);
+new ResizeObserver(draw).observe(svg);
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(draw);
 }
 </script>
